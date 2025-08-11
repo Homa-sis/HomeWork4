@@ -37,8 +37,8 @@ public class Main {
             System.out.println("Можно кататься на аттракционе, без сопровождения");
         }
 
-        int people = 48;
-        if (people >= 60) {
+        int people = 105;
+        if (people >= 60 && people<=102) {
             System.out.println("Если в вагоне " + people + " человек, то остались только стоячие места");
         } else if (people > 102) {
             System.out.println("Если в вагоне " + people + " человек, то мест не осталось");
